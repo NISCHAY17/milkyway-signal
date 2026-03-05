@@ -327,6 +327,8 @@ func _on_ai_response(_r: int, code: int, _h: PackedStringArray, body: PackedByte
 		_set_talk_mode(TalkMode.PLAYER_TYPING)
 		return
 
+
+
 	var candidate = json["candidates"][0]
 	if not candidate.has("content") or not candidate["content"].has("parts"):
 		npc_log("Invalid response structure")
